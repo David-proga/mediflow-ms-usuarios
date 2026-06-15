@@ -1,3 +1,4 @@
-D:\EVA-2\backend\ms-usuarios\src\main\java\com\mediflow\ms\config\CorsConfig.java
-D:\EVA-2\backend\ms-usuarios\src\main\java\com\mediflow\ms\MsUsuariosApplication.java
-D:\EVA-2\backend\ms-usuarios\src\main\java\com\mediflow\ms\controller\UsuarioController.java
+C:\Users\Duoc\Desktop\mediflow\pacientes\src\main\java\com\hospital\pacientes\controller\PacienteController.java
+C:\Users\Duoc\Desktop\mediflow\pacientes\src\main\java\com\hospital\pacientes\model\Paciente.java
+C:\Users\Duoc\Desktop\mediflow\pacientes\src\main\java\com\hospital\pacientes\PacientesApplication.java
+C:\Users\Duoc\Desktop\mediflow\pacientes\src\main\java\com\hospital\pacientes\repository\PacienteRepository.java

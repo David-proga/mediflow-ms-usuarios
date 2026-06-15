@@ -1,4 +1,4 @@
-com\mediflow\ms\controller\UsuarioController.class
-com\mediflow\ms\config\CorsConfig.class
-com\mediflow\ms\config\CorsConfig$1.class
-com\mediflow\ms\MsUsuariosApplication.class
+com\hospital\pacientes\repository\PacienteRepository.class
+com\hospital\pacientes\controller\PacienteController.class
+com\hospital\pacientes\PacientesApplication.class
+com\hospital\pacientes\model\Paciente.class
